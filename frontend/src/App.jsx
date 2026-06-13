@@ -20,7 +20,7 @@ import {
   Plus
 } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_API_BASE || "https://aegisai-r1e9.onrender.com";
 
 // Robust high-fidelity Mock Data Fallbacks for instant interactivity
 const MOCK_INVENTORY = [
